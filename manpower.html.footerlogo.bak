@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manpower Supply | Munshi Trading &amp; Contracting WLL</title>
+<meta name="description" content="Local manpower supply in Doha for construction projects: masons, carpenters, scaffolders, plumbers, electricians, firefighters, painters and more. Overseas recruitment from Bangladesh and India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar"><div class="container"><div class="tb-left"><span>P.O. Box 25540, Doha – Qatar</span><a href="tel:+97450690116">+974 5069 0116</a><a href="tel:+97455780875">+974 5578 0875</a></div><div class="tb-right"><a href="mailto:info@munshicontracting.com">info@munshicontracting.com</a></div></div></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><img src="assets/logo.webp" alt="Munshi Trading & Contracting WLL" class="brand-logo">
+      </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="has-drop"><a href="services.html" class="active">Services</a><ul class="dropdown"><li><a href="services.html">All Services</a></li><li><a href="fit-out.html">Fit-Out &amp; Finishing</a></li><li><a href="plumbing.html">Plumbing</a></li><li><a href="civil-renovation.html">Civil Renovation</a></li><li><a href="fire-protection.html">Fire Protection</a></li><li><a href="rcc-structural.html">RCC Structural Work</a></li><li><a href="masonry.html">Masonry Work</a></li><li><a href="manpower.html">Manpower Supply</a></li><li><a href="facility-management.html">Facility Management</a></li></ul></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn--primary nav-cta" href="contact.html">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero"><div class="container"><nav class="breadcrumbs"><a href="index.html">Home</a><span>/</span><a href="services.html">Services</a><span>/</span>Manpower Supply</nav><h1>Manpower Supply</h1><p>Skilled and unskilled construction manpower, locally and through overseas recruitment.</p></div></section>
+
+<section class="section">
+  <div class="container service-layout">
+    <div class="service-body reveal">
+      <h2>Local manpower for construction projects</h2>
+      <p>We outsource for construction projects all kinds of skilled and unskilled workers, with experienced candidates and on a proper flexible agreement basis.</p>
+      <h3>Trades available with us</h3>
+      <div class="grid grid-2" style="margin:20px 0">
+        <ul>
+          <li>Mason</li>
+          <li>Shuttering Carpenter</li>
+          <li>Scaffolder</li>
+          <li>Plumber</li>
+          <li>Electrician</li>
+          <li>Firefighter</li>
+        </ul>
+        <ul>
+          <li>Painter</li>
+          <li>Gypsum Mason</li>
+          <li>Tiles Mason</li>
+          <li>Labor</li>
+          <li>Duct Man</li>
+          <li>Welder</li>
+        </ul>
+      </div>
+      <div class="media-frame media-frame--wide" style="margin:28px 0"><span>assets/manpower-1.jpg</span></div>
+      <h3>Facility management manpower</h3>
+      <p>We supply local manpower for all kinds of cleaning to different business sectors, including hotels, shopping malls, offices and apartments.</p>
+      <h3>Overseas recruitment</h3>
+      <p>We have well-known recruitment sources to hire skilled and unskilled candidates from Bangladesh and India.</p>
+      <a class="btn btn--primary" href="contact.html">Request Manpower</a>
+    </div>
+    <aside>
+      <div class="side-card"><h3>Enquire about manpower</h3><p>Tell us the trades, quantities and duration you require.</p><p style="margin:0"><a class="btn btn--primary" href="contact.html" style="width:100%">Contact Us</a></p></div>
+      <div class="side-card"><h3>Other services</h3><ul class="side-list"><li><a href="fit-out.html">Fit-Out &amp; Finishing <span>→</span></a></li><li><a href="plumbing.html">Plumbing <span>→</span></a></li><li><a href="civil-renovation.html">Civil Renovation <span>→</span></a></li><li><a href="fire-protection.html">Fire Protection <span>→</span></a></li><li><a href="rcc-structural.html">RCC Structural <span>→</span></a></li><li><a href="masonry.html">Masonry Work <span>→</span></a></li><li><a href="facility-management.html">Facility Management <span>→</span></a></li></ul></div>
+    </aside>
+  </div>
+</section>
+
+<section class="cta-band"><div class="container cta-inner"><div><h2>Need manpower on site?</h2><p>Send us your trade list and required mobilisation date.</p></div><div class="cta-actions"><a class="btn btn--white" href="contact.html">Get a Quote</a></div></div></section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><div class="brand brand--footer"><svg class="brand-mark" viewBox="0 0 60 44" aria-hidden="true"><polygon points="0,44 18,6 30,30" fill="#0E8CA6"/><polygon points="22,44 40,6 60,44" fill="#ffffff"/></svg><span class="brand-text"><strong>MUNSHI</strong><small>Trading &amp; Contracting WLL</small></span></div><p>A well-known contracting company in Doha, Qatar — providing quality with the best to every project.</p></div>
+    <div><h4>Company</h4><ul class="footer-list"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="clients.html">Clients</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul class="footer-list"><li><a href="fit-out.html">Fit-Out &amp; Finishing</a></li><li><a href="plumbing.html">Plumbing</a></li><li><a href="civil-renovation.html">Civil Renovation</a></li><li><a href="fire-protection.html">Fire Protection</a></li><li><a href="rcc-structural.html">RCC Structural</a></li><li><a href="masonry.html">Masonry Work</a></li><li><a href="manpower.html">Manpower Supply</a></li><li><a href="facility-management.html">Facility Management</a></li></ul></div>
+    <div><h4>Contact</h4><ul class="footer-list"><li>P.O. Box: 25540, Doha – Qatar</li><li><a href="tel:+97450690116">+974 5069 0116</a></li><li><a href="tel:+97455780875">+974 5578 0875</a></li><li><a href="mailto:info@munshicontracting.com">info@munshicontracting.com</a></li><li><a href="https://www.munshicontracting.com">www.munshicontracting.com</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><div class="container footer-bottom-inner"><span>&copy; <span id="year">2025</span> Munshi Trading &amp; Contracting WLL. All rights reserved.</span><span>Doha – Qatar</span></div></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

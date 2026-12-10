@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Munshi Trading &amp; Contracting WLL | Doha, Qatar</title>
+<meta name="description" content="Munshi Trading & Contracting WLL is a well-known contracting company in Doha, Qatar delivering fit-out, plumbing, civil renovation, fire protection, RCC structural, masonry, manpower supply and facility management.">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left">
+      <span>P.O. Box 25540, Doha – Qatar</span>
+      <a href="tel:+97450690116">+974 5069 0116</a>
+      <a href="tel:+97455780875">+974 5578 0875</a>
+    </div>
+    <div class="tb-right">
+      <a href="mailto:info@munshicontracting.com">info@munshicontracting.com</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Munshi Trading and Contracting home">
+      <svg class="brand-mark" viewBox="0 0 60 44" aria-hidden="true">
+        <polygon points="0,44 18,6 30,30" fill="#0E8CA6"/>
+        <polygon points="22,44 40,6 60,44" fill="#0B1F3A"/>
+      </svg>
+      <span class="brand-text">
+        <strong>MUNSHI</strong>
+        <small>Trading &amp; Contracting WLL</small>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="has-drop">
+          <a href="services.html">Services</a>
+          <ul class="dropdown">
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="fit-out.html">Fit-Out &amp; Finishing</a></li>
+            <li><a href="plumbing.html">Plumbing</a></li>
+            <li><a href="civil-renovation.html">Civil Renovation</a></li>
+            <li><a href="fire-protection.html">Fire Protection</a></li>
+            <li><a href="rcc-structural.html">RCC Structural Work</a></li>
+            <li><a href="masonry.html">Masonry Work</a></li>
+            <li><a href="manpower.html">Manpower Supply</a></li>
+            <li><a href="facility-management.html">Facility Management</a></li>
+          </ul>
+        </li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn btn--primary nav-cta" href="contact.html">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow eyebrow--light">Doha – Qatar</span>
+      <h1>Building Qatar with quality, safety and trust.</h1>
+      <p>Munshi Trading &amp; Contracting WLL is a well-known contracting company in Doha, delivering fit-out, MEP, civil renovation, structural and manpower solutions for government and private projects across Qatar.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="contact.html">Request a Quotation</a>
+        <a class="btn btn--ghost" href="services.html">Explore Our Services</a>
+      </div>
+    </div>
+    <div class="media-frame media-frame--hero"><span>assets/home-hero.jpg</span></div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="stats">
+  <div class="container">
+    <div class="stat"><strong>Government Projects</strong><span>Trusted experience in Qatar</span></div>
+    <div class="stat"><strong>Quality Controlled</strong><span>Strict quality checks on every job</span></div>
+    <div class="stat"><strong>Safety First</strong><span>Safety protects people</span></div>
+    <div class="stat"><strong>Skilled Manpower</strong><span>Local &amp; overseas recruitment</span></div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="section">
+  <div class="container split reveal">
+    <div>
+      <span class="eyebrow">What We Do</span>
+      <h2>A contracting partner you can rely on</h2>
+      <p>Munshi Contracting WLL is a well-known contracting company in Doha who provides quality with the best to every project. We have experience working on valuable government projects in Qatar.</p>
+      <p>We believe in serving quality with the best and trust. We feel <strong>safety protects people</strong> — together, quality protects jobs.</p>
+      <ul class="check-list">
+        <li>Fit-out execution and interior finishing</li>
+        <li>Plumbing installation and sanitary fixtures</li>
+        <li>Civil renovation and maintenance works</li>
+        <li>Fire standpipe and automatic sprinkler systems</li>
+        <li>RCC structural works and masonry</li>
+        <li>Manpower supply and facility management</li>
+      </ul>
+      <a class="btn btn--outline" href="about.html">More About Us</a>
+    </div>
+    <div class="media-frame media-frame--wide"><span>assets/home-about.jpg</span></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Services</span>
+      <h2>Complete contracting solutions under one roof</h2>
+      <p>From first fix to final finish, our teams cover the full range of construction and maintenance trades.</p>
+    </div>
+    <div class="grid grid-3">
+      <a class="card service-card reveal" href="fit-out.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M6 21V8l6-4 6 4v13M10 21v-5h4v5"/></svg>
+        </div>
+        <h3>Fit-Out &amp; Finishing</h3>
+        <p>Gypsum ceilings, drywall and design works, painting and epoxy flooring.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card reveal" href="plumbing.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3v6a4 4 0 004 4h2a4 4 0 014 4v4M4 6h6M14 3h6v6"/></svg>
+        </div>
+        <h3>Plumbing</h3>
+        <p>Water supply, drainage supply and installation of all sanitary fixtures.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card reveal" href="civil-renovation.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12l9-9 9 9M5 10v11h14V10"/><path d="M9 21v-6h6v6"/></svg>
+        </div>
+        <h3>Civil Renovation</h3>
+        <p>Toilets, bathrooms, villas, shops and restaurants renovated to new designs.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card reveal" href="fire-protection.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3s5 4.5 5 9a5 5 0 01-10 0c0-4.5 5-9 5-9z"/><path d="M12 21v-3"/></svg>
+        </div>
+        <h3>Fire Protection</h3>
+        <p>Installation of fire standpipe systems and automatic sprinkler systems.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card reveal" href="rcc-structural.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20V8l9-5 9 5v12"/><path d="M3 14h18M8 20v-6M16 20v-6"/></svg>
+        </div>
+        <h3>RCC Structural Work</h3>
+        <p>Shuttering carpentry, form work, steel fixing and concrete works.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card reveal" href="masonry.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18v5H3zM3 12h18v5H3zM3 17h18v4H3z"/></svg>
+        </div>
+        <h3>Masonry Work</h3>
+        <p>Block, plaster, marble, ceramic, kerb stone, interlock and civil maintenance.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card reveal" href="manpower.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.5a3 3 0 010 5.6M17.5 20c0-2.4-.8-4.2-2-5.2"/></svg>
+        </div>
+        <h3>Manpower Supply</h3>
+        <p>Skilled and unskilled local manpower for construction projects and cleaning.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card reveal" href="facility-management.html">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V6l8-3 8 3v15"/><path d="M9 21v-5h6v5M8 10h1M15 10h1M8 13h1M15 13h1"/></svg>
+        </div>
+        <h3>Facility Management</h3>
+        <p>Cleaning and support services for hotels, malls, offices and apartments.</p>
+        <span class="card-link">View service →</span>
+      </a>
+      <a class="card service-card card--accent reveal" href="contact.html">
+        <h3>Have a project in mind?</h3>
+        <p>Send us your drawings, BOQ or site photos and our team will prepare a quotation for you.</p>
+        <span class="card-link">Contact us →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CORE VALUES -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Core Values</span>
+      <h2>What we stand for</h2>
+    </div>
+    <div class="grid grid-5">
+      <div class="value-card reveal"><h3>Integrity</h3><p>We do what we say we will do.</p></div>
+      <div class="value-card reveal"><h3>Teamwork</h3><p>We deliver better, together.</p></div>
+      <div class="value-card reveal"><h3>Performance</h3><p>We measure and improve results.</p></div>
+      <div class="value-card reveal"><h3>Learning</h3><p>We grow our people and our skills.</p></div>
+      <div class="value-card reveal"><h3>Courage</h3><p>We take ownership and act.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our Valuable Clients</span>
+      <h2>Trusted by leading organisations in Qatar</h2>
+    </div>
+    <div class="client-grid">
+      <div class="client-card reveal"><strong>Qatar University</strong></div>
+      <div class="client-card reveal"><strong>Kahramaa</strong></div>
+      <div class="client-card reveal"><strong>Barwa</strong></div>
+      <div class="client-card reveal"><strong>Hamad Medical Corporation</strong></div>
+      <div class="client-card reveal"><strong>Qatar Foundation</strong></div>
+      <div class="client-card reveal"><strong>Larsen &amp; Toubro</strong></div>
+    </div>
+    <div class="center mt-40"><a class="btn btn--outline" href="clients.html">See All Clients</a></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2>Let's build your next project together</h2>
+      <p>Call us on +974 5069 0116 or send your requirements by email.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn--white" href="contact.html">Get a Quote</a>
+      <a class="btn btn--ghost" href="tel:+97450690116">Call Now</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand--footer">
+        <svg class="brand-mark" viewBox="0 0 60 44" aria-hidden="true">
+          <polygon points="0,44 18,6 30,30" fill="#0E8CA6"/>
+          <polygon points="22,44 40,6 60,44" fill="#ffffff"/>
+        </svg>
+        <span class="brand-text">
+          <strong>MUNSHI</strong>
+          <small>Trading &amp; Contracting WLL</small>
+        </span>
+      </div>
+      <p>A well-known contracting company in Doha, Qatar — providing quality with the best to every project.</p>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul class="footer-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul class="footer-list">
+        <li><a href="fit-out.html">Fit-Out &amp; Finishing</a></li>
+        <li><a href="plumbing.html">Plumbing</a></li>
+        <li><a href="civil-renovation.html">Civil Renovation</a></li>
+        <li><a href="fire-protection.html">Fire Protection</a></li>
+        <li><a href="rcc-structural.html">RCC Structural</a></li>
+        <li><a href="masonry.html">Masonry Work</a></li>
+        <li><a href="manpower.html">Manpower Supply</a></li>
+        <li><a href="facility-management.html">Facility Management</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer-list">
+        <li>P.O. Box: 25540, Doha – Qatar</li>
+        <li><a href="tel:+97450690116">+974 5069 0116</a></li>
+        <li><a href="tel:+97455780875">+974 5578 0875</a></li>
+        <li><a href="mailto:info@munshicontracting.com">info@munshicontracting.com</a></li>
+        <li><a href="https://www.munshicontracting.com">www.munshicontracting.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span>&copy; <span id="year">2025</span> Munshi Trading &amp; Contracting WLL. All rights reserved.</span>
+      <span>Doha – Qatar</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
