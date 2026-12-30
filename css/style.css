@@ -579,3 +579,635 @@ p{margin:0 0 1.1em}
 .brand--footer{
   color:#0B1F3A;
 }
+
+
+/* ============================================================
+   Media-frame image support (added by fix_home_about_image.py)
+   ------------------------------------------------------------
+   The original .media-frame styles were built for text
+   placeholders (dashed border + ::after frame + padding).
+   When a real <img> is placed inside .media-frame, those
+   placeholder styles must be neutralised and the image must
+   fill the frame edge-to-edge without distortion.
+   ============================================================ */
+
+/* Image fills the entire frame, ignoring placeholder padding. */
+.media-frame > img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+  z-index:1;
+}
+
+/* When the frame actually contains an image, drop the
+   placeholder look: no dashed border, no padding, no inner
+   ::after overlay. :has() is supported in all current
+   browsers (Chrome 105+, Safari 15.4+, Firefox 121+). */
+.media-frame:has(> img){
+  padding:0;
+  border:0;
+  background:#0B1F3A;
+  color:transparent;
+  font-size:0;
+  letter-spacing:0;
+}
+.media-frame:has(> img)::after{
+  display:none;
+}
+
+/* Fallback for very old browsers without :has().
+   If the JS adds .has-media to the frame, same result. */
+.media-frame.has-media{
+  padding:0;
+  border:0;
+  background:#0B1F3A;
+}
+.media-frame.has-media::after{
+  display:none;
+}
+
+/* ============================================================
+   Bulk site fixes (added by fix_site.py)
+   ============================================================ */
+
+/* ---- Media-frame image support (for all fixed media-frames) ---- */
+.media-frame > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.media-frame:has(> img) {
+  padding: 0;
+  border: 0;
+  background: #0B1F3A;
+}
+.media-frame:has(> img)::after {
+  display: none;
+}
+
+/* ---- WhatsApp floating button ---- */
+.wa-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  background: #25D366;
+  color: #fff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  z-index: 9999;
+  box-shadow: 0 6px 20px rgba(0,0,0,.25);
+  transition: transform .2s ease, box-shadow .2s ease;
+  text-decoration: none;
+}
+.wa-float:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 26px rgba(0,0,0,.35);
+  color: #fff;
+}
+.wa-float svg { display: block; }
+@media (max-width: 720px) {
+  .wa-float { width: 52px; height: 52px; bottom: 16px; right: 16px; }
+}
+
+/* ---- Projects grid (4 x 3 on desktop) ---- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.project-card {
+  background: #fff;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -24px rgba(11,31,58,.35);
+  border-color: #CFE3EA;
+}
+.project-card .media-frame {
+  border-radius: 0;
+  aspect-ratio: 4 / 3;
+  background: #0B1F3A;
+}
+.project-card h3 {
+  padding: 14px 18px;
+  margin: 0;
+  font-size: 16px;
+  color: #0B1F3A;
+  font-family: 'Poppins', system-ui, sans-serif;
+  border-top: 1px solid #E2E8F0;
+}
+@media (max-width: 1024px) {
+  .project-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 720px) {
+  .project-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+}
+@media (max-width: 480px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Projects details table (Excel-like) ---- */
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 18px 40px -30px rgba(11,31,58,.18);
+}
+.projects-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+  font-size: 14.5px;
+}
+.projects-table thead th {
+  background: #0B1F3A;
+  color: #fff;
+  text-align: left;
+  padding: 16px 18px;
+  font-family: 'Poppins', system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+.projects-table thead th:last-child { border-right: 0; }
+.projects-table tbody td {
+  padding: 14px 18px;
+  border-top: 1px solid #E2E8F0;
+  border-right: 1px solid #E2E8F0;
+  color: #3D4C61;
+  vertical-align: top;
+}
+.projects-table tbody td:last-child { border-right: 0; }
+.projects-table tbody tr:nth-child(even) { background: #F5F8FC; }
+.projects-table tbody tr:hover { background: #E8F6F9; }
+
+
+/* ============================================================
+   Projects 3-col + map embed (added by fix_projects_and_maps.py)
+   ============================================================ */
+
+/* ---- Projects grid: 3 cols, 16:9 images (wider, like home-about) ---- */
+.project-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+.project-card .media-frame {
+  aspect-ratio: 16 / 9;
+}
+@media (max-width: 1024px) {
+  .project-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Footer map strip ---- */
+.footer-map {
+  margin-top: 40px;
+  padding: 36px 0 0;
+  border-top: 1px solid #E2E8F0;
+}
+.footer-map iframe {
+  display: block;
+  width: 100%;
+  height: 220px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(11,31,58,.08);
+}
+@media (max-width: 720px) {
+  .footer-map { margin-top: 28px; padding: 26px 0 0; }
+  .footer-map iframe { height: 180px; }
+}
+
+/* ---- Contact page map embed ---- */
+.contact-map-embed {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(11,31,58,.08);
+}
+.contact-map-embed iframe {
+  display: block;
+  width: 100%;
+  height: 320px;
+  border: 0;
+}
+@media (max-width: 720px) {
+  .contact-map-embed iframe { height: 240px; }
+}
+
+
+/* ============================================================
+   Third-pass fixes (added by fix_third_pass.py)
+   ============================================================ */
+
+/* ---- 1. Topbar: centre the email after removing tb-left ---- */
+.topbar .container {
+  justify-content: center;
+}
+
+/* ---- 2. Image fallback overlay ---- */
+/* When an <img> inside a .media-frame fails to load, JS sets the parent
+   to .img-missing and stores the src in data-img-src. This ::before then
+   shows the filename so the developer knows what to place in assets/. */
+.media-frame.img-missing::before {
+  content: attr(data-img-src);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+  color: #7C8CA1;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-align: center;
+  word-break: break-all;
+  background: linear-gradient(135deg, #EDF3F9 0%, #DCE7F1 100%);
+  border: 1px dashed #B9C9DB;
+  border-radius: 12px;
+  z-index: 2;
+  pointer-events: none;
+}
+.media-frame.img-missing::after {
+  display: none;
+}
+
+/* ---- 3. Service cards: unique colour per service ---- */
+.service-card[href="fit-out.html"] {
+  background: #E8F6F9;
+  border-color: #0E8CA6 !important;
+}
+.service-card[href="fit-out.html"] .icon-box {
+  background: #0E8CA6;
+  color: #fff;
+}
+
+.service-card[href="plumbing.html"] {
+  background: #E7F0FB;
+  border-color: #2563EB !important;
+}
+.service-card[href="plumbing.html"] .icon-box {
+  background: #2563EB;
+  color: #fff;
+}
+
+.service-card[href="civil-renovation.html"] {
+  background: #EAF7EE;
+  border-color: #16A34A !important;
+}
+.service-card[href="civil-renovation.html"] .icon-box {
+  background: #16A34A;
+  color: #fff;
+}
+
+.service-card[href="fire-protection.html"] {
+  background: #FDECEC;
+  border-color: #DC2626 !important;
+}
+.service-card[href="fire-protection.html"] .icon-box {
+  background: #DC2626;
+  color: #fff;
+}
+
+.service-card[href="rcc-structural.html"] {
+  background: #EFF2F7;
+  border-color: #475569 !important;
+}
+.service-card[href="rcc-structural.html"] .icon-box {
+  background: #475569;
+  color: #fff;
+}
+
+.service-card[href="masonry.html"] {
+  background: #FDF3E7;
+  border-color: #D97706 !important;
+}
+.service-card[href="masonry.html"] .icon-box {
+  background: #D97706;
+  color: #fff;
+}
+
+.service-card[href="manpower.html"] {
+  background: #F3EDFB;
+  border-color: #7C3AED !important;
+}
+.service-card[href="manpower.html"] .icon-box {
+  background: #7C3AED;
+  color: #fff;
+}
+
+.service-card[href="facility-management.html"] {
+  background: #FCEBF3;
+  border-color: #DB2777 !important;
+}
+.service-card[href="facility-management.html"] .icon-box {
+  background: #DB2777;
+  color: #fff;
+}
+
+
+/* ============================================================
+   Fourth-pass fixes (added by fix_fourth_pass.py)
+   ============================================================ */
+
+/* ---- Home page client cards: logo + name, keep 120px height ---- */
+.client-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  text-align: center;
+}
+.client-card .client-logo {
+  width: 100%;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.client-card .client-logo img {
+  max-width: 140px;
+  max-height: 55px;
+  object-fit: contain;
+  display: block;
+}
+
+/* ---- Core Values image (replaces 5 value cards) ---- */
+.core-value-img-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px -24px rgba(11,31,58,.35);
+  background: #0B1F3A;
+}
+.core-value-img-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---- Service cards: remove outline, add matching shade ---- */
+
+.card.service-card[href="fit-out.html"] {
+  background: linear-gradient(180deg, #E8F6F9 0%, #C9E5ED 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(14,140,166,.55) !important;
+}
+.card.service-card[href="fit-out.html"]:hover {
+  background: linear-gradient(180deg, #C9E5ED 0%, #E8F6F9 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(14,140,166,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+.card.service-card[href="plumbing.html"] {
+  background: linear-gradient(180deg, #E7F0FB 0%, #CCE0F7 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(37,99,235,.55) !important;
+}
+.card.service-card[href="plumbing.html"]:hover {
+  background: linear-gradient(180deg, #CCE0F7 0%, #E7F0FB 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(37,99,235,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+.card.service-card[href="civil-renovation.html"] {
+  background: linear-gradient(180deg, #EAF7EE 0%, #CBEBD4 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(22,163,74,.55) !important;
+}
+.card.service-card[href="civil-renovation.html"]:hover {
+  background: linear-gradient(180deg, #CBEBD4 0%, #EAF7EE 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(22,163,74,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+.card.service-card[href="fire-protection.html"] {
+  background: linear-gradient(180deg, #FDECEC 0%, #F8D2D2 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(220,38,38,.55) !important;
+}
+.card.service-card[href="fire-protection.html"]:hover {
+  background: linear-gradient(180deg, #F8D2D2 0%, #FDECEC 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(220,38,38,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+.card.service-card[href="rcc-structural.html"] {
+  background: linear-gradient(180deg, #EFF2F7 0%, #D8DFEA 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(71,85,105,.55) !important;
+}
+.card.service-card[href="rcc-structural.html"]:hover {
+  background: linear-gradient(180deg, #D8DFEA 0%, #EFF2F7 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(71,85,105,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+.card.service-card[href="masonry.html"] {
+  background: linear-gradient(180deg, #FDF3E7 0%, #F5E1C6 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(217,119,6,.55) !important;
+}
+.card.service-card[href="masonry.html"]:hover {
+  background: linear-gradient(180deg, #F5E1C6 0%, #FDF3E7 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(217,119,6,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+.card.service-card[href="manpower.html"] {
+  background: linear-gradient(180deg, #F3EDFB 0%, #DFD1F5 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(124,58,237,.55) !important;
+}
+.card.service-card[href="manpower.html"]:hover {
+  background: linear-gradient(180deg, #DFD1F5 0%, #F3EDFB 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(124,58,237,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+.card.service-card[href="facility-management.html"] {
+  background: linear-gradient(180deg, #FCEBF3 0%, #F6D0E0 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 24px -16px rgba(219,39,119,.55) !important;
+}
+.card.service-card[href="facility-management.html"]:hover {
+  background: linear-gradient(180deg, #F6D0E0 0%, #FCEBF3 100%) !important;
+  border-color: transparent !important;
+  box-shadow: 0 18px 32px -18px rgba(219,39,119,.7) !important;
+  transform: translateY(-4px) !important;
+}
+
+
+/* ============================================================
+   Projects carousel (added by fix_projects_slider.py)
+   ============================================================ */
+
+.project-slider {
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #0B1F3A;
+  box-shadow: 0 18px 40px -24px rgba(11,31,58,.35);
+  outline: none;
+}
+.project-slider:focus {
+  box-shadow: 0 18px 40px -24px rgba(11,31,58,.35), 0 0 0 3px rgba(14,140,166,.35);
+}
+
+.slider-viewport { position: relative; overflow: hidden; }
+
+.slider-track {
+  display: flex;
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+
+.slide {
+  flex: 0 0 100%;
+  position: relative;
+  min-width: 0;
+}
+
+/* Slide image roughly fills the space of 3 previous rows */
+.slide .media-frame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+  background: #0B1F3A;
+  overflow: hidden;
+  min-height: 0;
+}
+.slide .media-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  z-index: 1;
+}
+.slide .media-frame::after { display: none; }
+
+.slide-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 40px 28px 20px;
+  background: linear-gradient(
+    to top,
+    rgba(11,31,58,.92) 0%,
+    rgba(11,31,58,.55) 55%,
+    rgba(11,31,58,0) 100%
+  );
+  color: #fff;
+  font-family: 'Poppins', system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255,255,255,.92);
+  color: #0B1F3A;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 18px rgba(11,31,58,.3);
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+  z-index: 3;
+  font-family: system-ui, sans-serif;
+  padding: 0 0 3px 0;
+}
+.slider-btn:hover {
+  background: #fff;
+  transform: translateY(-50%) scale(1.08);
+  box-shadow: 0 8px 22px rgba(11,31,58,.4);
+}
+.slider-btn:active { transform: translateY(-50%) scale(0.98); }
+.slider-btn--prev { left: 18px; }
+.slider-btn--next { right: 18px; }
+
+.slider-dots {
+  position: absolute;
+  bottom: 74px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 3;
+  padding: 6px 12px;
+  background: rgba(11,31,58,.35);
+  border-radius: 999px;
+  backdrop-filter: blur(6px);
+}
+.slider-dots button {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 0;
+  padding: 0;
+  background: rgba(255,255,255,.5);
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+.slider-dots button:hover { background: rgba(255,255,255,.8); }
+.slider-dots button.active { background: #fff; transform: scale(1.4); }
+
+@media (max-width: 1024px) {
+  .slider-btn { width: 46px; height: 46px; font-size: 24px; }
+}
+@media (max-width: 720px) {
+  .slide .media-frame { aspect-ratio: 4 / 3; }
+  .slider-btn { width: 40px; height: 40px; font-size: 20px; }
+  .slider-btn--prev { left: 10px; }
+  .slider-btn--next { right: 10px; }
+  .slide-caption { font-size: 16px; padding: 30px 18px 14px; }
+  .slider-dots { bottom: 58px; }
+}

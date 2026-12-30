@@ -13,24 +13,11 @@
 </head>
 <body>
 
-<div class="topbar">
-  <div class="container">
-    <div class="tb-left">
-      <span>P.O. Box 25540, Doha – Qatar</span>
-      <a href="tel:+97450690116">+974 5069 0116</a>
-      <a href="tel:+97455780875">+974 5578 0875</a>
-    </div>
-    <div class="tb-right">
-      <a href="mailto:info@munshicontracting.com">info@munshicontracting.com</a>
-    </div>
-  </div>
-</div>
-
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html" aria-label="Munshi Trading and Contracting home">
       <img src="assets/logo.webp" alt="Munshi Trading & Contracting WLL" class="brand-logo">
-      </a>
+    </a>
     <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">
       <span></span><span></span><span></span>
     </button>
@@ -52,6 +39,7 @@
             <li><a href="facility-management.html">Facility Management</a></li>
           </ul>
         </li>
+        <li><a href="projects.html">Projects</a></li>
         <li><a href="clients.html">Clients</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -105,7 +93,11 @@
       </ul>
       <a class="btn btn--outline" href="about.html">More About Us</a>
     </div>
-    <div class="media-frame media-frame--wide"><span>assets/home-about.jpg</span></div>
+    <div class="media-frame media-frame--wide">
+      <img src="assets/home-about.jpg"
+           alt="Munshi Trading & Contracting team at a project site in Doha, Qatar"
+           width="1200" height="750" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('img-missing');this.parentElement.setAttribute('data-img-src','assets/home-about.jpg')">
+    </div>
   </div>
 </section>
 
@@ -198,12 +190,10 @@
       <span class="eyebrow">Core Values</span>
       <h2>What we stand for</h2>
     </div>
-    <div class="grid grid-5">
-      <div class="value-card reveal"><h3>Integrity</h3><p>We do what we say we will do.</p></div>
-      <div class="value-card reveal"><h3>Teamwork</h3><p>We deliver better, together.</p></div>
-      <div class="value-card reveal"><h3>Performance</h3><p>We measure and improve results.</p></div>
-      <div class="value-card reveal"><h3>Learning</h3><p>We grow our people and our skills.</p></div>
-      <div class="value-card reveal"><h3>Courage</h3><p>We take ownership and act.</p></div>
+    <div class="core-value-img-wrap reveal">
+      <img src="assets/Core-Value.jpeg" alt="Core Values"
+           onerror="this.onerror=null;this.src='assets/Core-Value.jpg'"
+           loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -216,12 +206,42 @@
       <h2>Trusted by leading organisations in Qatar</h2>
     </div>
     <div class="client-grid">
-      <div class="client-card reveal"><strong>Qatar University</strong></div>
-      <div class="client-card reveal"><strong>Kahramaa</strong></div>
-      <div class="client-card reveal"><strong>Barwa</strong></div>
-      <div class="client-card reveal"><strong>Hamad Medical Corporation</strong></div>
-      <div class="client-card reveal"><strong>Qatar Foundation</strong></div>
-      <div class="client-card reveal"><strong>Larsen &amp; Toubro</strong></div>
+      <div class="client-card reveal">
+        <div class="client-logo">
+          <img src="assets/clients/qatar-university.png" alt="Qatar University" loading="lazy" decoding="async">
+        </div>
+        <strong>Qatar University</strong>
+      </div>
+      <div class="client-card reveal">
+        <div class="client-logo">
+          <img src="assets/clients/kahramaa.png" alt="Kahramaa" loading="lazy" decoding="async">
+        </div>
+        <strong>Kahramaa</strong>
+      </div>
+      <div class="client-card reveal">
+        <div class="client-logo">
+          <img src="assets/clients/barwa.png" alt="Barwa" loading="lazy" decoding="async">
+        </div>
+        <strong>Barwa</strong>
+      </div>
+      <div class="client-card reveal">
+        <div class="client-logo">
+          <img src="assets/clients/hamad-medical.png" alt="Hamad Medical Corporation" loading="lazy" decoding="async">
+        </div>
+        <strong>Hamad Medical Corporation</strong>
+      </div>
+      <div class="client-card reveal">
+        <div class="client-logo">
+          <img src="assets/clients/qatar-foundation.png" alt="Qatar Foundation" loading="lazy" decoding="async">
+        </div>
+        <strong>Qatar Foundation</strong>
+      </div>
+      <div class="client-card reveal">
+        <div class="client-logo">
+          <img src="assets/clients/larsen-toubro.png" alt="Larsen &amp; Toubro" loading="lazy" decoding="async">
+        </div>
+        <strong>Larsen &amp; Toubro</strong>
+      </div>
     </div>
     <div class="center mt-40"><a class="btn btn--outline" href="clients.html">See All Clients</a></div>
   </div>
@@ -253,7 +273,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About Us</a></li>
         <li><a href="services.html">Services</a></li>
-        <li><a href="clients.html">Clients</a></li>
+        <li><a href="projects.html">Projects</a></li><li><a href="clients.html">Clients</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
@@ -273,15 +293,24 @@
     <div>
       <h4>Contact</h4>
       <ul class="footer-list">
-        <li>P.O. Box: 25540, Doha – Qatar</li>
+        <li><a href="https://maps.app.goo.gl/FQTWsbzpQvuz21xB7" target="_blank" rel="noopener">Doha – Qatar · View on Google Maps</a></li>
         <li><a href="tel:+97450690116">+974 5069 0116</a></li>
-        <li><a href="tel:+97455780875">+974 5578 0875</a></li>
+        <li><a href="tel:+97441428116">+974 41428116</a></li>
         <li><a href="mailto:info@munshicontracting.com">info@munshicontracting.com</a></li>
         <li><a href="https://www.munshicontracting.com">www.munshicontracting.com</a></li>
       </ul>
     </div>
   </div>
-  <div class="footer-bottom">
+  <div class="footer-map">
+  <div class="container">
+    <iframe src="https://www.google.com/maps?q=Munshi+Trading+%26+Contracting+WLL,+Doha,+Qatar&hl=en&output=embed"
+      width="100%" height="220" style="border:0;border-radius:12px"
+      loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen></iframe>
+  </div>
+</div>
+
+<div class="footer-bottom">
     <div class="container footer-bottom-inner">
       <span>&copy; <span id="year">2025</span> Munshi Trading &amp; Contracting WLL. All rights reserved.</span>
       <span>Doha – Qatar</span>
@@ -290,5 +319,9 @@
 </footer>
 
 <script src="js/main.js"></script>
+
+<a href="https://wa.me/97450690116" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
 </body>
 </html>
